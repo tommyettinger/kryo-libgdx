@@ -5,10 +5,10 @@ Kryo 5.x support for libGDX classes.
 
 Use JitPack.io as your repository (which gdx-liftoff projects already can do) and depend on:
 ```
-implementation "com.github.tommyettinger:kryo-libgdx:1.14.2.2"
+implementation "com.github.tommyettinger:kryo-libgdx:1.14.2.3"
 ```
 
-This depends on Kryo 5.6.2 .
+This depends on Kryo 5.7.1 .
 
 ## Older Versions
 
